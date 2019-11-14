@@ -21,10 +21,16 @@
 #### Get player statistics
 `mc.blocksmc(""player-username-here").then(result => console.log(result));`
 
+## HiveMC - https://blocksmc.com/
+
+#### Get player statistics
+`mc.hivemc(""player-username-here", type*).then(result => console.log(result));
+*type can be: `profile`, `SG`, `BP`, `CAI`, `CR`, `DR`, `HB`
+
 ## FunCraft - https://www.funcraft.net/fr 
 
 #### Get player statistics
-`mc.blocksmc(""player-username-here").then(result => console.log(result));`
+`mc.funcraft(""player-username-here").then(result => console.log(result));`
 
 ## Mineplex - https://www.mineplex.com/home/
 
