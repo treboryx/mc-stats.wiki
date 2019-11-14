@@ -25,6 +25,7 @@
 
 #### Get player statistics
 `mc.hivemc(""player-username-here", type*).then(result => console.log(result));
+
 *type can be: `profile`, `SG`, `BP`, `CAI`, `CR`, `DR`, `HB`
 
 ## FunCraft - https://www.funcraft.net/fr 
